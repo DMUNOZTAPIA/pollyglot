@@ -1,117 +1,143 @@
 * {
   box-sizing: border-box;
-  padding: 0%;
-  margin: 0%;
-}
-body{
-    background-color: rgb(210, 215, 212);
+  margin: 0;
+  padding: 0;
 }
 
-.main_container {
+body {
+  background-color: #eff0f4;
+  font-family: Poppins, sans-serif;
+}
+
+.container {
+  margin: 0 auto;
   width: 390px;
   height: 780px;
-  margin: 0 auto;
-  margin-top: 6rem;
-  box-shadow: 2px 2px 1px rgb(0 0 0 / 20%);
+  margin-top: 80px;
   display: flex;
-  align-items: center;
   flex-direction: column;
-  justify-content: space-between;
-  background-color: white;
+  background-color: #fff;
+  font-size: 20px;
+  color: #333;
+  line-height: 150%;
 }
 
-.header_container {
-  margin-top: 0px;
-  width: 390px;
-  height: 213px;
+header {
+  background-color: #0d182e;
   background-image: url("/assets/worldmap.png");
   background-position: center;
+  background-repeat: no-repeat;
   background-size: cover;
   display: flex;
-  align-items: center;
   flex-direction: row;
-  gap: 20px;
+  align-items: center;
   justify-content: center;
+  margin-bottom: 10px;
+  height: 213px;
 }
 
-img {
-  height: 94.88px;
+.parrot {
+  height: 85px;
 }
 
-.title {
-  width: 196.1px;
-  height: 75.93px;
-  h1 {
-    font-size: 43.42px;
-    color: #32cd32;
-    font-family: sans-serif;
-  }
-  h3 {
-    font-size: 12px;
-    color: #ffff;
-    font-family: Arial, Helvetica, sans-serif;
-  }
+.header-text {
+  margin: 0 0 10px 20px;
 }
 
-.text_container {
-  width: 362px;
-  height: 505px;
-  border: 4px solid black;
-  border-radius: 5px;
-  margin-bottom: 30px;
+.header-text h1 {
+  font: 800 43px "Big Shoulders Display", sans-serif;
+  color: #32cd32;
+  margin-bottom: 0;
+}
+
+.header-text p {
+  font: 12px Poppins, sans-serif;
+  color: #fff;
+  margin-top: 0;
+}
+
+main {
+  border-radius: 15px;
+  border-color: #252f42;
+  border-style: solid;
+  border-width: 4px;
+  padding: 10px 20px 43px;
+  margin: 15px 20px 25px;
+}
+
+.section-title {
+  color: #035a9d;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.section-textarea {
+  font-family: Poppins, sans-serif;
+  border-radius: 8px;
+  background-color: #eff0f4;
+  margin: 20px 0 5px;
+  width: 100%;
+  padding: 10px 12px 48px;
+  resize: none;
+  border: none;
+  font-size: 16px;
+  color: #333;
+}
+
+.section-textarea:focus {
+  outline: 2px solid #035a9d;
+  outline-offset: -2px;
+}
+
+.languages {
+  display: flex;
+  flex-direction: column;
+}
+
+.language-container {
   display: flex;
   align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  form {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-direction: column;
-    gap:20px;
-    label{
-        font-size: 20px;
-    }
-    textarea {
-      width: 317px;
-      height: 118px;
-      background-color: #eff0f4;
-      border: 0px;
-      resize: none;
-      padding: 20px;
-    }
-    #fr,
-    #sp,
-    #jp {
-      width: 30px;
-      height: 20px;
-    }
-    fieldset {
-      width: 70%;
-      margin: 20px;
-      gap: 20px;
-      display: flex;
-      align-items: flex-start;
-      flex-direction: column;
-      border: none;
-      label{
-        display: flex;
-        align-items: center;
-        gap:10px;
-        
-      }
-    }
-  }
+  gap: 13px;
+  white-space: nowrap;
+  margin: 15px 0 0 24px;
 }
 
-button{
-    background-color: #035A9D;
-    width: 322px;
-    height: 50px;
-    font-size: 24px;
-    font-family:monospace;
-    color:#ffff;
-    border-radius: 5px;
-    border: none;
-    cursor: pointer;
+.language {
+  width: 16px;
+  height: 16px;
+  margin: auto 0;
+  accent-color: #035a9d;
+}
+
+.flag {
+  width: 30px;
+  border-color: #999;
+  border-style: solid;
+  border-width: 1px;
+}
+
+.translate-btn,
+.restart-btn {
+  border: none;
+  border-radius: 6px;
+  background-color: #035a9d;
+  margin-top: 40px;
+  color: #fff;
+  padding: 10px 60px;
+  font: 24px Poppins, sans-serif;
+  cursor: pointer;
+  width: 100%;
+}
+
+.translate-btn:hover,
+.restart-btn:hover {
+  opacity: 0.9;
+}
+
+.translate-btn:disabled,
+.restart-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
 }

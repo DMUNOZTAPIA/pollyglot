@@ -1,48 +1,73 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="index.css" />
   </head>
   <body>
-    <main class="main_container">
-      <header class="header">
-        <section class="header_container">
-          <img src="/assets/parrot.png" alt="parrot image" />
-          <div class="title">
-            <h1>PollyGlot</h1>
-            <h3>Perfect translation Every Time</h3>
-          </div>
-        </section>
+    <div class="container">
+      <header>
+        <img class="parrot" src="/assets/parrot.png" alt="parrot image" />
+        <div class="header-text">
+          <h1>PollyGlot</h1>
+          <p>Perfect Translation Every Time</p>
+        </div>
       </header>
-      <section class="text_container">
-        <form>
-          <label for="text">text to translate 👇</label>
+
+      <main>
+        <section class="input-page" id="input-page">
+          <h2 class="section-title">Text to translate 👇</h2>
           <textarea
-            id="text"
-            name="text"
-            placeholder="Your text here..."
+            class="section-textarea"
+            id="input-text"
+            placeholder="How are you?"
           ></textarea>
-          <legend>Select language 👇</legend>
-          <fieldset>
-            <label>
-              <input type="radio" name="language" value="fr" />
-              French <img src="/assets/fr-flag.png" id="fr" />
-            </label>
-            <label>
-              <input type="radio" name="language" value="fr" />
-              Spanish <img src="/assets/sp-flag.png" id="fr" />
-            </label>
-            <label>
-              <input type="radio" name="language" value="fr" />
-              Japanese <img src="/assets/jpn-flag.png" id="fr" />
-            </label>
-          </fieldset>
-          <button>Translate</button>
-        </form>
-      </section>
-    </main>
+
+          <h2 class="section-title">Select language 👇</h2>
+          <div class="languages">
+            <div class="language-container">
+              <input type="radio" id="french" name="language" value="French" class="language" />
+              <label for="french">French</label>
+              <img src="/assets/fr-flag.png" class="flag" alt="French flag" />
+            </div>
+            <div class="language-container">
+              <input type="radio" id="spanish" name="language" value="Spanish" class="language" />
+              <label for="spanish">Spanish</label>
+              <img src="/assets/sp-flag.png" class="flag" alt="Spanish flag" />
+            </div>
+            <div class="language-container">
+              <input type="radio" id="japanese" name="language" value="Japanese" class="language" />
+              <label for="japanese">Japanese</label>
+              <img src="/assets/jpn-flag.png" class="flag" alt="Japanese flag" />
+            </div>
+          </div>
+
+          <button class="translate-btn" id="translate-btn">Translate</button>
+        </section>
+
+        <section class="output-page" id="output-page" hidden>
+          <h2 class="section-title">Original Text 👇</h2>
+          <textarea
+            class="section-textarea"
+            id="output-original-text"
+            readonly
+          ></textarea>
+
+          <h2 class="section-title">Your Translation 👇</h2>
+          <textarea
+            class="section-textarea"
+            id="output-translated-text"
+            readonly
+          ></textarea>
+
+          <button class="restart-btn" id="restart-btn">Start Over</button>
+        </section>
+      </main>
+    </div>
     <script src="index.js" type="module"></script>
   </body>
 </html>

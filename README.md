@@ -1,19 +1,59 @@
-# Getting Started
-Install the dependencies and run the project
-```
+# 🦜 PollyGlot
+
+Traductor de texto impulsado por inteligencia artificial. Elegís el texto, seleccionás el idioma destino (francés, español o japonés), y PollyGlot te devuelve la traducción al instante.
+
+## 📸 Vista previa
+
+La app simula una interfaz móvil (390×780px) con un header decorativo, un campo de texto, selector de idioma con banderas y un botón de traducción.
+
+## 🛠️ Tech Stack
+
+- **Frontend:** HTML5, CSS3 (con nesting nativo), JavaScript ES Modules
+- **Backend:** Node.js + Express
+- **API:** Groq (compatible con OpenAI SDK)
+- **Build tool:** Vite
+
+## 🚀 Instalación
+
+```bash
+# Clonar el repositorio
+git clone <url-del-repo>
+
+# Instalar dependencias
 npm install
+
+# Ejecutar en desarrollo
 npm start
 ```
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+El servidor arranca en `http://localhost:3000`.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+## 📁 Estructura del proyecto
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+```
+pollyglot/
+├── assets/          # Imágenes (logo, banderas, mapa)
+├── .env             # Variables de entorno (API key)
+├── index.html       # Entry point HTML
+├── index.css        # Estilos (CSS nesting)
+├── index.js         # Lógica del frontend
+├── server.js        # Proxy backend (Express)
+├── package.json     # Dependencias y scripts
+└── vite.config.js   # Configuración de Vite
+```
 
-Happy Coding!
+## ⚙️ Configuración
+
+El archivo `.env` contiene las variables necesarias:
+
+```env
+OPENAI_API_BASE_URL = "https://api.groq.com/openai/v1"
+AI_MODEL = "openai/gpt-oss-20b"
+OPENAI_API_KEY = "tu-api-key-aquí"
+```
+
+> **Nota:** La API key nunca se expone al cliente. El backend (`server.js`) actúa como proxy seguro.
+
+## 📄 Licencia
+
+Proyecto educativo creado como parte del [Scrimba Fullstack Developer Path](https://scrimba.com/fullstack-path-c0fullstack).
